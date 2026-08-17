@@ -21,7 +21,7 @@ html { scroll-behavior: smooth; }
 
 body {
     font-family: 'Outfit', sans-serif;
-    background-white;
+    background:white;
     color: gold;
     background-image: 
         radial-gradient(circle at 10% 20%, rgba(139, 92, 246, 0.15) 0%, transparent 40%),
@@ -157,5 +157,5 @@ body {
     color:royalblue
 }
 .feature-card p{
-    color:#000000
+    color:#000000;
 }
